@@ -1,1 +1,3 @@
-
+langchain-nvidia-ai-endpoints
+langgraph
+jupyter
